@@ -1,0 +1,27 @@
+{
+  "name": "tercerproyecto",
+  "version": "1.0.0",
+  "description": "uso de seeguridad en backend",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Adrian B",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "joi": "^17.13.3",
+    "mysql2": "^3.14.3",
+    "reflect-metadata": "^0.2.2",
+    "signale": "^1.4.0",
+    "typeorm": "^0.3.25"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
