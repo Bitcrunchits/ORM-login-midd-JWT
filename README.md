@@ -26,3 +26,37 @@ Este proyecto es una aplicación web construida con **Node.js** y el framework *
 En resumen, este proyecto está diseñado para ser robusto y seguro, utilizando TypeORM para una gestión eficiente de la base de datos y Express para manejar las rutas y peticiones, todo con una capa de seguridad y registro para un desarrollo más ágil y controlado.
 
 * Se inicia con: "npm start" o " npm run dev" en modo desarrollador para usar nodemon.
+
+### Testeo en thunder Client
+
+Para testear y probar desde TC, debemos acceder a los siguientes endpoints: 
+POST localhost:3000/api/users/login
+POST localhost:3000/api/users/register
+
+**mediante un body con el siguiente json content:**
+{
+    "username": "adriandev2",
+    "password": "mi_contraseña2_segura"
+};
+**a lo que devuelve la siguiente salida.**
+{
+  "message": "User registered successfully",
+  "user": {
+    "username": "adriandev2"
+  }
+}
+
+**si ingresamos en la ruta login con el mismo JSON content.**
+
+{
+    "username": "adriandev2",
+    "password": "mi_contraseña2_segura"
+}
+**nos devolvera la sigueinte salida:**
+
+{
+  "message": "Login successful",
+  "user": {
+    "username": "adriandev2"
+  }
+}.
