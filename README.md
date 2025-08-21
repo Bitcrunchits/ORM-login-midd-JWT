@@ -35,21 +35,21 @@ POST localhost:3000/api/users/register
 
 **mediante un body con el siguiente json content:**
 {
-    "username": "adriandev2",
+    "username": "Mi_nombre_usuario",
     "password": "mi_contraseña2_segura"
 };
 **a lo que devuelve la siguiente salida.**
 {
   "message": "User registered successfully",
   "user": {
-    "username": "adriandev2"
+    "username": "Mi_nombre_usuario"
   }
 }
 
 **si ingresamos en la ruta login con el mismo JSON content.**
 
 {
-    "username": "adriandev2",
+    "username": "Mi_nombre_usuario",
     "password": "mi_contraseña2_segura"
 }
 **nos devolvera la sigueinte salida:**
@@ -57,6 +57,6 @@ POST localhost:3000/api/users/register
 {
   "message": "Login successful",
   "user": {
-    "username": "adriandev2"
+    "username": "Mi_nombre_usuario"
   }
 }.
