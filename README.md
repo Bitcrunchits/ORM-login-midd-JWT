@@ -38,25 +38,16 @@ POST localhost:3000/api/users/register
     "username": "Mi_nombre_usuario",
     "password": "mi_contraseña2_segura"
 };
-**a lo que devuelve la siguiente salida.**
-{
-  "message": "User registered successfully",
-  "user": {
-    "username": "Mi_nombre_usuario"
-  }
-}
 
-**si ingresamos en la ruta login con el mismo JSON content.**
 
-{
-    "username": "Mi_nombre_usuario",
-    "password": "mi_contraseña2_segura"
-}
-**nos devolvera la sigueinte salida:**
+**Integracion de JWT validación de TOKEN**
 
-{
-  "message": "Login successful",
-  "user": {
-    "username": "Mi_nombre_usuario"
-  }
-}.
+// Rutas distintas para cada acción
+userRouter.post('/register', validate(createUser), register);
+userRouter.post('/login', validate (loginUser), login);
+userRouter.get('/users', authMiddleware, findAll);
+ 
+Vemos que se agrega al endpoints el authMiddleware, es quienhace la validacion del token para 
+traer la infomracion del GET desde DB.
+Debemos usar la ruta GET  userRouter.get('/users', authMiddleware, findAll);
+para poder probar el validador de tokens del archivo auth.middleware.js 

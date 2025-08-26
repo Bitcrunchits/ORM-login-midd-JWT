@@ -11,12 +11,12 @@ const envsSchema = joi.object({
     DB_PASS: joi.string().allow('').optional(),
     DB_HOST: joi.string().required(),
     NODE_ENV: joi.string().required(),
+    JWT_SECRET: joi.string().required(),
 })
     .unknown(true);
 
 const { value, error } = envsSchema.validate(process.env);
-if (error) throw new Error(error.message); // comprobación de errores en variables de entorno.
-
+if (error) throw new Error(error.message);
 
 export const envs = {
     PORT: value.PORT,
@@ -26,4 +26,5 @@ export const envs = {
     DB_PASS: value.DB_PASS,
     DB_HOST: value.DB_HOST,
     NODE_ENV: value.NODE_ENV,
+    JWT_SECRET: value.JWT_SECRET,
 };
